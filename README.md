@@ -23,3 +23,6 @@ Os vídeos sugeridos aguardam avaliação técnica integral. O armazenamento é 
 
 ## V12
 Fotografia WebP local com três pontos interativos vinculados aos exercícios existentes. A foto não comprova não conformidades.
+
+## V13
+Laboratório de riscos com fotografia real e três marcadores interativos. As quatro missões anteriores permanecem. Não constitui gêmeo digital físico validado.
