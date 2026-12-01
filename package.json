@@ -1,6 +1,6 @@
 {
   "name": "nr10-smart-academy",
-  "version": "9.0.0",
+  "version": "12.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",

@@ -1,24 +1,25 @@
-# NR-10 Smart Academy V9 — SENAI HUB
+# NR-10 Smart Academy V11 — SENAI HUB
 
-Projeto Next.js/React/TypeScript, preserva os módulos V8 e adiciona a **Academia do PIE**.
+## Novo laboratório: inspeção virtual e PIE
 
-## Executar
+Planta industrial vetorial interativa, cinco pontos de inspeção, decisões comentadas, vínculo com documentos do PIE, notas, progresso local, relatório JSON e impressão em PDF pelo navegador. A inspeção é **didática e fictícia**; não representa laudo, PIE formal, análise de risco ou autorização de serviço.
+
+## Instalação
 
 ```bash
 npm install
 npm run dev
 ```
 
-Acesse http://localhost:3000 e clique em **Academia do PIE**.
+Abra http://localhost:3000 e selecione **Inspeção virtual V11**.
 
-## V9
-- Microaulas sobre o Prontuário de Instalações Elétricas;
-- Caracterização fictícia de empresa e análise didática do limite de 75 kW na redação de 2019;
-- Checklist 10.2.3 e 10.2.4(a-g), requisitos extras do SEP (10.2.5), com condições;
-- Anotações, status e progresso persistidos somente no navegador (localStorage);
-- Exportação JSON e impressão/PDF pelo navegador;
-- Quiz comentado.
+## Mantido da V10
 
-**Atenção:** simulação didática, não gera prontuário oficial nem substitui profissional habilitado. Consultar versão vigente e requisitos SEP/proximidade. Não inserir dados pessoais ou empresariais sensíveis neste protótipo.
+Trilhas, videoteca, EPIs e CA, Academia PIE, estudo de caso PIE V10, simuladores de QGBT e subestação 3D. Sem painel docente. Logo SENAI HUB e rodapé: Coordenação Área de Energia: Joelson Mendes.
 
-Referência: https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/norma-regulamentadora-no-10-nr-10
+## Limitações
+
+Os vídeos sugeridos aguardam avaliação técnica integral. O armazenamento é local e não há autenticação nem banco de dados. A planta é esquemática, não modelo BIM/CAD. Validar o texto normativo vigente e as condições técnicas antes de usar em capacitação formal.
+
+## V12
+Fotografia WebP local com três pontos interativos vinculados aos exercícios existentes. A foto não comprova não conformidades.
