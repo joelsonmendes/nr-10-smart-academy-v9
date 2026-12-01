@@ -1,5 +1,5 @@
-import InspectionV11 from './InspectionV11';
 'use client';
+import InspectionV11 from './InspectionV11';
 import PPEAcademy from './PPEAcademy';
 import CAAcademy from './CAAcademy';
 import PIEAcademy from './PIEAcademy';
